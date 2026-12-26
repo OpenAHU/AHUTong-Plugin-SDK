@@ -1,0 +1,6 @@
+{
+  "rows": [
+    {"type": "text", "title": "课表速览", "text": "使用本机已有课表，不会主动登录或同步。"},
+    {"type": "schedule", "title": "本学期课程"}
+  ]
+}

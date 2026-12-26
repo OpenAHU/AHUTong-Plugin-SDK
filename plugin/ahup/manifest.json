@@ -1,0 +1,10 @@
+{
+  "id": "org.openahu.example.courses",
+  "title": "课程速览",
+  "summary": "按星期查看本学期课程",
+  "author": "OpenAHU",
+  "version": "1.0.0",
+  "tint": "0xFF126556",
+  "entryClass": "org.openahu.example.CoursePlugin",
+  "capabilities": ["SCHEDULE_READ", "PLUGIN_STORAGE"]
+}

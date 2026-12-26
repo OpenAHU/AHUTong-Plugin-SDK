@@ -1,0 +1,9 @@
+{
+  "id": "org.openahu.example.page",
+  "title": "我的课表",
+  "summary": "显示本学期已同步课程",
+  "author": "OpenAHU",
+  "version": "1.0.0",
+  "entryClass": "declarative",
+  "capabilities": ["SCHEDULE_READ"]
+}
